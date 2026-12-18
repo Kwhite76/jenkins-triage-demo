@@ -5,8 +5,7 @@ def total(cart):
     """Add up a cart.
 
     Args:
-        cart: a dict with "items", a list of (price, quantity) pairs,
-            or None when empty
+        cart: a dict with "items", a list of (price, quantity) pairs, or None when empty
 
     Returns:
         The total price.
