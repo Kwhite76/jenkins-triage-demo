@@ -10,4 +10,6 @@ def total(cart):
     Returns:
         The total price.
     """
+    if cart["items"] is None:
+        return 0
     return sum(price * quantity for price, quantity in cart["items"])
